@@ -1,6 +1,6 @@
 ---
 name: research
-description: 统筹科研工作流。适用于论文检索、飞书和 Zotero 论文入库、阅读、综述、创新构思、模型与实验、绘图、写作、审稿和引文核查，以及串联这些科研环节。
+description: 统筹科研工作流。适用于论文检索、飞书和 Zotero 论文入库、精读与文库整理、综述、创新构思、模型与实验、绘图、写作、审稿和引文核查，以及串联这些科研环节。
 ---
 
 # 科研助手
@@ -21,7 +21,7 @@ description: 统筹科研工作流。适用于论文检索、飞书和 Zotero �
 | --- | --- | --- |
 | 按主题获得论文清单 | `$paper-search` | [论文检索](../paper-search/SKILL.md) |
 | 把指定论文登记到用户提供的飞书表格并归档至 Zotero | `$paper-intake` | [论文入库](../paper-intake/SKILL.md) |
-| 从指定论文提取方法、结果和局限 | `$paper-reading` | [论文精读](../paper-reading/SKILL.md) |
+| 从指定论文提取方法、结果和局限，或整理 Zotero 已有条目和分类 | `$paper-reading` | [论文精读与 Zotero 整理](../paper-reading/SKILL.md) |
 | 跨论文比较并形成文献综述 | `$literature-review` | [文献综述](../literature-review/SKILL.md) |
 | 从证据和现有工作的限制提出研究假设 | `$research-innovation` | [科研创新点挖掘](../research-innovation/SKILL.md) |
 | 设计网络结构和实现接口 | `$model-design` | [网络模型设计](../model-design/SKILL.md) |

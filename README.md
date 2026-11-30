@@ -24,7 +24,7 @@ $paper-intake 把这篇论文登记到本次指定的飞书表格 <链接>，并
 | 综合 | [`$research`](.agents/skills/research/SKILL.md) | 根据目标选择模块，按需要交接文献、数据和稿件 |
 | 文献 | [`$paper-search`](.agents/skills/paper-search/SKILL.md) | 按主题检索论文，核对版本和出处 |
 | 文献 | [`$paper-intake`](.agents/skills/paper-intake/SKILL.md) | 核对书目并去重，登记到飞书，归档条目和 PDF 到 Zotero |
-| 文献 | [`$paper-reading`](.agents/skills/paper-reading/SKILL.md) | 提取论文的核心方法、结果和局限，可按需保存 Zotero 笔记 |
+| 文献 | [`$paper-reading`](.agents/skills/paper-reading/SKILL.md) | 精读论文，按条目或分类整理 Zotero 书目字段、中文笔记和标签 |
 | 文献 | [`$literature-review`](.agents/skills/literature-review/SKILL.md) | 用证据矩阵比较研究并撰写综述 |
 | 研究方案 | [`$research-innovation`](.agents/skills/research-innovation/SKILL.md) | 从研究空白提出可检验的假设 |
 | 研究方案 | [`$model-design`](.agents/skills/model-design/SKILL.md) | 设计网络结构、数据流、张量接口和验证方案 |
